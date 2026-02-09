@@ -1,0 +1,41 @@
+{
+  "variantName": "cards-news",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-02-09T13:58:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.mazda.co.jp/",
+    "originPage": "Mazda Japan homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "news-items",
+    "imagePattern": "large",
+    "structure": "image + title + date cards in grid"
+  },
+  "contentPattern": {
+    "structure": "grid of cards with image, title, date",
+    "buttonCount": 0,
+    "imageCount": 8
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "news article listings",
+      "award/achievement cards",
+      "event announcement grids",
+      "blog post previews"
+    ],
+    "notSuitableFor": [
+      "product feature cards with CTAs",
+      "team member profiles",
+      "pricing comparison cards"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-02-09T13:58:00.000Z"
+  }
+}
