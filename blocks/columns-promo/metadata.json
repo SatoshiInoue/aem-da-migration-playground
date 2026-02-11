@@ -1,0 +1,40 @@
+{
+  "variantName": "columns-promo",
+  "baseBlock": "columns",
+  "version": "1.0.0",
+  "created": "2026-02-09T13:58:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.mazda.co.jp/",
+    "originPage": "Mazda Japan homepage",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "promotional-cards",
+    "imagePattern": "large",
+    "structure": "2 columns with image + heading + text + link"
+  },
+  "contentPattern": {
+    "structure": "2 promotional items side-by-side",
+    "buttonCount": 2,
+    "imageCount": 2
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "promotional content pairs",
+      "feature highlights",
+      "service comparison blocks"
+    ],
+    "notSuitableFor": [
+      "text-only side-by-side content",
+      "image galleries",
+      "multi-row column layouts"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-02-09T13:58:00.000Z"
+  }
+}

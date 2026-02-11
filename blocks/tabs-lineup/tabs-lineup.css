@@ -1,0 +1,154 @@
+/* Tabs Lineup - Mazda Japan vehicle lineup tabbed section */
+
+.tabs-lineup {
+  padding: 0;
+}
+
+/* Tab navigation bar */
+.tabs-lineup .tabs-lineup-list {
+  display: flex;
+  gap: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--border-color);
+  justify-content: center;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.tabs-lineup .tabs-lineup-list::-webkit-scrollbar {
+  display: none;
+}
+
+.tabs-lineup .tabs-lineup-list button {
+  flex: 0 0 auto;
+  margin: 0;
+  border: none;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  padding: 12px 20px;
+  background-color: transparent;
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: var(--body-font-size-s);
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: center;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease;
+  position: relative;
+}
+
+.tabs-lineup .tabs-lineup-list button p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.tabs-lineup .tabs-lineup-list button:hover {
+  color: var(--text-color);
+  background-color: transparent;
+  border-bottom-color: var(--text-color);
+}
+
+.tabs-lineup .tabs-lineup-list button[aria-selected='true'] {
+  color: var(--text-color);
+  background-color: transparent;
+  border-bottom: 2px solid var(--text-color);
+  font-weight: 700;
+  cursor: default;
+}
+
+/* Tab panels */
+.tabs-lineup .tabs-lineup-panel {
+  margin-top: 0;
+  padding: 24px 16px;
+  border: none;
+  overflow: visible;
+}
+
+.tabs-lineup .tabs-lineup-panel[aria-hidden='true'] {
+  display: none;
+}
+
+/* Vehicle grid */
+.tabs-lineup-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px 16px;
+}
+
+.tabs-lineup-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: var(--text-color);
+  text-align: center;
+  transition: opacity 0.2s ease;
+}
+
+.tabs-lineup-card:hover {
+  opacity: 0.8;
+}
+
+.tabs-lineup-card picture {
+  display: block;
+  width: 100%;
+}
+
+.tabs-lineup-card picture img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.tabs-lineup-card-name {
+  font-size: var(--body-font-size-s);
+  font-weight: 700;
+  margin-top: 8px;
+  color: var(--text-color);
+}
+
+.tabs-lineup-card-desc {
+  font-size: var(--body-font-size-xs);
+  color: var(--text-color-secondary, #666);
+  margin-top: 4px;
+  line-height: 1.4;
+}
+
+/* Hide injected LiveReload scripts */
+.tabs-lineup script {
+  display: none !important;
+}
+
+/* Tablet: 3 columns */
+@media (width >= 600px) {
+  .tabs-lineup .tabs-lineup-list button {
+    padding: 14px 24px;
+    font-size: var(--body-font-size-m);
+  }
+
+  .tabs-lineup-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px 24px;
+  }
+}
+
+/* Desktop: 4 columns */
+@media (width >= 900px) {
+  .tabs-lineup .tabs-lineup-list button {
+    padding: 16px 32px;
+    font-size: var(--body-font-size-m);
+  }
+
+  .tabs-lineup .tabs-lineup-panel {
+    padding: 40px 0;
+  }
+
+  .tabs-lineup-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px 32px;
+  }
+}

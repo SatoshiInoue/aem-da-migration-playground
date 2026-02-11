@@ -1,0 +1,40 @@
+{
+  "variantName": "carousel-hero",
+  "baseBlock": "carousel",
+  "version": "1.0.0",
+  "created": "2026-02-09T13:58:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.mazda.co.jp/",
+    "originPage": "Mazda Japan homepage",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "hero-carousel",
+    "imagePattern": "large",
+    "structure": "image slides + navigation controls"
+  },
+  "contentPattern": {
+    "structure": "3 full-width image slides with links",
+    "buttonCount": 0,
+    "imageCount": 3
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "homepage hero carousels",
+      "promotional image sliders",
+      "campaign banner rotations"
+    ],
+    "notSuitableFor": [
+      "text-heavy content carousels",
+      "product detail sliders",
+      "thumbnail galleries"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-02-09T13:58:00.000Z"
+  }
+}

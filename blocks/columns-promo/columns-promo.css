@@ -1,0 +1,74 @@
+/* Columns Promo - Mazda Japan promotional two-column cards */
+
+.columns-promo {
+  padding: 40px 0;
+}
+
+.columns-promo > div {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.columns-promo > div > div {
+  background-color: var(--light-color);
+  overflow: hidden;
+}
+
+.columns-promo > div > .columns-promo-img-col {
+  order: 0;
+}
+
+.columns-promo > div > .columns-promo-img-col img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  transition: opacity 0.3s ease;
+}
+
+.columns-promo > div > .columns-promo-img-col a {
+  display: block;
+  line-height: 0;
+}
+
+.columns-promo > div > .columns-promo-img-col a:hover img {
+  opacity: 0.85;
+}
+
+.columns-promo > div > div:not(.columns-promo-img-col) {
+  padding: 20px 0 10px;
+}
+
+.columns-promo > div > div:not(.columns-promo-img-col) h3,
+.columns-promo > div > div:not(.columns-promo-img-col) strong {
+  font-size: var(--heading-font-size-m);
+  font-weight: 700;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.columns-promo > div > div:not(.columns-promo-img-col) p {
+  font-size: var(--body-font-size-s);
+  color: var(--text-color);
+  line-height: 1.8;
+  margin: 4px 0;
+}
+
+.columns-promo img {
+  width: 100%;
+  height: auto;
+}
+
+@media (width >= 900px) {
+  .columns-promo > div {
+    flex-direction: row;
+    gap: 40px;
+    align-items: flex-start;
+  }
+
+  .columns-promo > div > div {
+    flex: 1;
+    order: unset;
+  }
+}

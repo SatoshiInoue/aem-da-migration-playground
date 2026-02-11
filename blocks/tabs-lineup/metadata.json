@@ -1,0 +1,40 @@
+{
+  "variantName": "tabs-lineup",
+  "baseBlock": "tabs",
+  "version": "1.0.0",
+  "created": "2026-02-09T13:58:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.mazda.co.jp/",
+    "originPage": "Mazda Japan homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "product-lineup",
+    "imagePattern": "large",
+    "structure": "category tabs with grid content"
+  },
+  "contentPattern": {
+    "structure": "5 tabs with vehicle grid cards inside",
+    "buttonCount": 5,
+    "imageCount": 13
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "product category listings",
+      "vehicle lineup pages",
+      "categorized content grids"
+    ],
+    "notSuitableFor": [
+      "simple text tab content",
+      "FAQ-style tabs",
+      "single-item tab panels"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-02-09T13:58:00.000Z"
+  }
+}

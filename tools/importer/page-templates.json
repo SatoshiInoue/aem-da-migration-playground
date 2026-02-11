@@ -1,0 +1,27 @@
+{
+  "templates": [
+    {
+      "name": "mazda-homepage",
+      "urls": ["https://www.mazda.co.jp/"],
+      "description": "Mazda Japan official homepage with hero carousel, promo columns, vehicle lineup tabs, news cards, and awards cards",
+      "blocks": [
+        {
+          "name": "carousel-hero",
+          "instances": ["section.HeroCarousel"]
+        },
+        {
+          "name": "columns-promo",
+          "instances": [".TwoColumnLayout.size__gutter"]
+        },
+        {
+          "name": "tabs-lineup",
+          "instances": [".FeatureCategories"]
+        },
+        {
+          "name": "cards-news",
+          "instances": [".Notification"]
+        }
+      ]
+    }
+  ]
+}
