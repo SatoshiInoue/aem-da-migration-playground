@@ -308,9 +308,29 @@ main > .section:first-of-type {
   margin-top: 0;
 }
 
+/* Centered section headings (Mazda style) */
+main > .section h2 {
+  text-align: center;
+  margin-bottom: var(--spacing-m);
+}
+
+main > .section h3 {
+  text-align: center;
+}
+
+/* Full-width carousel section (no padding) */
+main > .section:first-of-type > div {
+  max-width: none;
+  padding: 0;
+}
+
 @media (width >= 900px) {
   main > .section > div {
     padding: 0 40px;
+  }
+
+  main > .section:first-of-type > div {
+    padding: 0;
   }
 }
 
@@ -355,4 +375,12 @@ main .section.dark a.button:any-link {
 main .section.dark a.button:hover {
   background-color: #fff;
   color: var(--dark-color);
+}
+
+/* Hide LiveReload scripts injected by aem up dev server */
+body script,
+header script,
+footer script,
+main script {
+  display: none !important;
 }

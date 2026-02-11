@@ -1,5 +1,5 @@
-import { fetchPlaceholders } from '../../scripts/aem.js';
-import { moveInstrumentation } from '../../scripts/scripts.js';
+const fetchPlaceholders = async () => ({});
+const moveInstrumentation = () => {};
 
 function updateActiveSlide(slide) {
   const block = slide.closest('.carousel-hero');

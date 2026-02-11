@@ -1,5 +1,6 @@
 import { createOptimizedPicture } from '../../scripts/aem.js';
-import { moveInstrumentation } from '../../scripts/scripts.js';
+
+const moveInstrumentation = () => {};
 
 export default function decorate(block) {
   /* change to ul, li */
